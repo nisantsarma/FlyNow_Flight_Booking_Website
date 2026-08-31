@@ -3,7 +3,7 @@
 Welcome to **FlyNow**, a modern flight booking web application built using the **MERN** stack. FlyNow enables users to **search, book, and manage flights** with ease, featuring **secure Razorpay payment integration** for seamless transactions.
 
 🔗 **Live Demo:** [https://flynow-five.vercel.app/](https://flynow-five.vercel.app/)  
-🔗 **GitHub Repo:** [github.com/rupangkan25/FlyNow-Flight-Booking-Website](https://github.com/rupangkan25/FlyNow-Flight-Booking-Website)
+🔗 **GitHub Repo:** [github.com/nisantsarma/FlyNow_Flight_Booking_Website](https://github.com/nisantsarma/FlyNow_Flight_Booking_Website)
 
 ---
 
@@ -38,7 +38,7 @@ FlyNow provides:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/rupangkan25/FlyNow-Flight-Booking-Website.git
+git clone https://github.com/nisantsarma/FlyNow_Flight_Booking_Website.git
 ```
 
 ### Setup Frontend
@@ -107,4 +107,4 @@ This project is licensed under the **MIT License**.
 
 ## 🙋‍♂️ Maintainer
 
-Made with ❤️ by [Rupangkan Mazumdar](https://github.com/rupangkan25)
+Made with ❤️ by [Nisant Sarma](https://github.com/nisantsarma)
